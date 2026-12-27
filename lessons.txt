@@ -56,3 +56,333 @@ a bit is a 0 or a 1.
 software is the programs that run on a computer.
 hardware is the parts you can touch.
 python is a programming language.
+q: what is a mouse? a: it is a tool you use to point and click.
+q: tell me about a mouse. a: a mouse is a tool you use to point and click.
+q: do you know a mouse? a: yes, a mouse is a tool you use to point and click.
+a mouse is a tool you use to point and click.
+q: what is a keyboard? a: it is a tool you use to type.
+q: tell me about a keyboard. a: a keyboard is a tool you use to type.
+q: do you know a keyboard? a: yes, a keyboard is a tool you use to type.
+a keyboard is a tool you use to type.
+q: what is a microphone? a: it is an input device that records sound.
+q: tell me about a microphone. a: a microphone is an input device that records sound.
+q: do you know a microphone? a: yes, a microphone is an input device that records sound.
+a microphone is an input device that records sound.
+q: what is a screen? a: it is an output device that shows pictures.
+q: tell me about a screen. a: a screen is an output device that shows pictures.
+q: do you know a screen? a: yes, a screen is an output device that shows pictures.
+a screen is an output device that shows pictures.
+q: what is a speaker? a: it is an output device that plays sound.
+q: tell me about a speaker. a: a speaker is an output device that plays sound.
+q: do you know a speaker? a: yes, a speaker is an output device that plays sound.
+a speaker is an output device that plays sound.
+q: what is a printer? a: it is an output device that prints on paper.
+q: tell me about a printer. a: a printer is an output device that prints on paper.
+q: do you know a printer? a: yes, a printer is an output device that prints on paper.
+a printer is an output device that prints on paper.
+q: what is a camera? a: it is an input device that takes pictures.
+q: tell me about a camera. a: a camera is an input device that takes pictures.
+q: do you know a camera? a: yes, a camera is an input device that takes pictures.
+a camera is an input device that takes pictures.
+q: what is a scanner? a: it is an input device that copies paper into the computer.
+q: tell me about a scanner. a: a scanner is an input device that copies paper into the computer.
+q: do you know a scanner? a: yes, a scanner is an input device that copies paper into the computer.
+a scanner is an input device that copies paper into the computer.
+q: tell me about the cpu. a: the cpu is the brain of the computer.
+q: do you know the cpu? a: yes, the cpu is the brain of the computer.
+q: tell me about ram. a: ram is short term memory.
+q: do you know ram? a: yes, ram is short term memory.
+q: what is a disk? a: it is a part that stores files for a long time.
+q: tell me about a disk. a: a disk is a part that stores files for a long time.
+q: do you know a disk? a: yes, a disk is a part that stores files for a long time.
+a disk is a part that stores files for a long time.
+q: what is the gpu? a: it is a chip that does many small jobs at once.
+q: tell me about the gpu. a: the gpu is a chip that does many small jobs at once.
+q: do you know the gpu? a: yes, the gpu is a chip that does many small jobs at once.
+the gpu is a chip that does many small jobs at once.
+q: what is the motherboard? a: it is the main board that connects the parts.
+q: tell me about the motherboard. a: the motherboard is the main board that connects the parts.
+q: do you know the motherboard? a: yes, the motherboard is the main board that connects the parts.
+the motherboard is the main board that connects the parts.
+q: what is a computer? a: it is a machine that follows instructions.
+q: tell me about a computer. a: a computer is a machine that follows instructions.
+q: do you know a computer? a: yes, a computer is a machine that follows instructions.
+a computer is a machine that follows instructions.
+q: what is software? a: it is the programs that run on a computer.
+q: tell me about software. a: software is the programs that run on a computer.
+q: do you know software? a: yes, software is the programs that run on a computer.
+q: what is hardware? a: it is the parts you can touch.
+q: tell me about hardware. a: hardware is the parts you can touch.
+q: do you know hardware? a: yes, hardware is the parts you can touch.
+q: what is a program? a: it is a list of instructions.
+q: tell me about a program. a: a program is a list of instructions.
+q: do you know a program? a: yes, a program is a list of instructions.
+a program is a list of instructions.
+q: what is python? a: it is a programming language.
+q: tell me about python. a: python is a programming language.
+q: do you know python? a: yes, python is a programming language.
+q: what is code? a: it is instructions written for a computer.
+q: tell me about code. a: code is instructions written for a computer.
+q: do you know code? a: yes, code is instructions written for a computer.
+code is instructions written for a computer.
+q: what is a bug? a: it is a mistake in a program.
+q: tell me about a bug. a: a bug is a mistake in a program.
+q: do you know a bug? a: yes, a bug is a mistake in a program.
+a bug is a mistake in a program.
+q: what is a file? a: it is a named group of data.
+q: tell me about a file. a: a file is a named group of data.
+q: do you know a file? a: yes, a file is a named group of data.
+a file is a named group of data.
+q: what is a folder? a: it is a place to keep files.
+q: tell me about a folder. a: a folder is a place to keep files.
+q: do you know a folder? a: yes, a folder is a place to keep files.
+a folder is a place to keep files.
+q: what is the internet? a: it is a network that connects computers.
+q: tell me about the internet. a: the internet is a network that connects computers.
+q: do you know the internet? a: yes, the internet is a network that connects computers.
+the internet is a network that connects computers.
+q: what is an algorithm? a: it is a set of steps to solve a problem.
+q: tell me about an algorithm. a: an algorithm is a set of steps to solve a problem.
+q: do you know an algorithm? a: yes, an algorithm is a set of steps to solve a problem.
+an algorithm is a set of steps to solve a problem.
+q: what is a bit? a: it is a 0 or a 1.
+q: tell me about a bit. a: a bit is a 0 or a 1.
+q: do you know a bit? a: yes, a bit is a 0 or a 1.
+q: what is a byte? a: it is a group of 8 bits.
+q: tell me about a byte. a: a byte is a group of 8 bits.
+q: do you know a byte? a: yes, a byte is a group of 8 bits.
+a byte is a group of 8 bits.
+q: what is ai? a: it is computers doing tasks that need thinking.
+q: tell me about ai. a: ai is computers doing tasks that need thinking.
+q: do you know ai? a: yes, ai is computers doing tasks that need thinking.
+ai is computers doing tasks that need thinking.
+q: what is an llm? a: it is a model that guesses the next piece of text.
+q: tell me about an llm. a: an llm is a model that guesses the next piece of text.
+q: do you know an llm? a: yes, an llm is a model that guesses the next piece of text.
+an llm is a model that guesses the next piece of text.
+q: what is the sun? a: it is a star.
+q: tell me about the sun. a: the sun is a star.
+q: do you know the sun? a: yes, the sun is a star.
+the sun is a star.
+q: what is the earth? a: it is the planet we live on.
+q: tell me about the earth. a: the earth is the planet we live on.
+q: do you know the earth? a: yes, the earth is the planet we live on.
+the earth is the planet we live on.
+q: what is the moon? a: it is a rock that goes around the earth.
+q: tell me about the moon. a: the moon is a rock that goes around the earth.
+q: do you know the moon? a: yes, the moon is a rock that goes around the earth.
+the moon is a rock that goes around the earth.
+q: what is water? a: it is made of hydrogen and oxygen.
+q: tell me about water. a: water is made of hydrogen and oxygen.
+q: do you know water? a: yes, water is made of hydrogen and oxygen.
+water is made of hydrogen and oxygen.
+q: what is ice? a: it is frozen water.
+q: tell me about ice. a: ice is frozen water.
+q: do you know ice? a: yes, ice is frozen water.
+ice is frozen water.
+q: what is steam? a: it is water as a hot gas.
+q: tell me about steam. a: steam is water as a hot gas.
+q: do you know steam? a: yes, steam is water as a hot gas.
+steam is water as a hot gas.
+q: what is gravity? a: it is the pull that brings things down.
+q: tell me about gravity. a: gravity is the pull that brings things down.
+q: do you know gravity? a: yes, gravity is the pull that brings things down.
+gravity is the pull that brings things down.
+q: what is oxygen? a: it is a gas we need to breathe.
+q: tell me about oxygen. a: oxygen is a gas we need to breathe.
+q: do you know oxygen? a: yes, oxygen is a gas we need to breathe.
+oxygen is a gas we need to breathe.
+q: what is a plant? a: it is a living thing that makes food from light.
+q: tell me about a plant. a: a plant is a living thing that makes food from light.
+q: do you know a plant? a: yes, a plant is a living thing that makes food from light.
+a plant is a living thing that makes food from light.
+q: what is the heart? a: it is the organ that pumps blood.
+q: tell me about the heart. a: the heart is the organ that pumps blood.
+q: do you know the heart? a: yes, the heart is the organ that pumps blood.
+the heart is the organ that pumps blood.
+q: what is the brain? a: it is the organ we think with.
+q: tell me about the brain. a: the brain is the organ we think with.
+q: do you know the brain? a: yes, the brain is the organ we think with.
+the brain is the organ we think with.
+q: what is an atom? a: it is a tiny building block of matter.
+q: tell me about an atom. a: an atom is a tiny building block of matter.
+q: do you know an atom? a: yes, an atom is a tiny building block of matter.
+an atom is a tiny building block of matter.
+q: what letter does apple start with? a: apple starts with a.
+q: what comes after a? a: b comes after a.
+q: what letter does ball start with? a: ball starts with b.
+q: what comes after b? a: c comes after b.
+q: what letter does cat start with? a: cat starts with c.
+q: what comes after c? a: d comes after c.
+q: what letter does dog start with? a: dog starts with d.
+q: what comes after d? a: e comes after d.
+q: what letter does egg start with? a: egg starts with e.
+q: what comes after e? a: f comes after e.
+q: what letter does fish start with? a: fish starts with f.
+q: what comes after f? a: g comes after f.
+q: what letter does goat start with? a: goat starts with g.
+q: what comes after g? a: h comes after g.
+q: what letter does hat start with? a: hat starts with h.
+q: what comes after h? a: i comes after h.
+q: what letter does ice start with? a: ice starts with i.
+q: what comes after i? a: j comes after i.
+q: what letter does jam start with? a: jam starts with j.
+q: what comes after j? a: k comes after j.
+q: what letter does kite start with? a: kite starts with k.
+q: what comes after k? a: l comes after k.
+q: what letter does lion start with? a: lion starts with l.
+q: what comes after l? a: m comes after l.
+q: what letter does moon start with? a: moon starts with m.
+q: what comes after m? a: n comes after m.
+q: what letter does nest start with? a: nest starts with n.
+q: what comes after n? a: o comes after n.
+q: what letter does orange start with? a: orange starts with o.
+q: what comes after o? a: p comes after o.
+q: what letter does pen start with? a: pen starts with p.
+q: what comes after p? a: q comes after p.
+q: what letter does queen start with? a: queen starts with q.
+q: what comes after q? a: r comes after q.
+q: what letter does rain start with? a: rain starts with r.
+q: what comes after r? a: s comes after r.
+q: what letter does sun start with? a: sun starts with s.
+q: what comes after s? a: t comes after s.
+q: what letter does tree start with? a: tree starts with t.
+q: what comes after t? a: u comes after t.
+q: what letter does umbrella start with? a: umbrella starts with u.
+q: what comes after u? a: v comes after u.
+q: what letter does van start with? a: van starts with v.
+q: what comes after v? a: w comes after v.
+q: what letter does water start with? a: water starts with w.
+q: what comes after w? a: x comes after w.
+q: what letter does box start with? a: box starts with b.
+q: what comes after x? a: y comes after x.
+q: what letter does yarn start with? a: yarn starts with y.
+q: what comes after y? a: z comes after y.
+q: what letter does zebra start with? a: zebra starts with z.
+q: what is 0 + 0? a: 0 + 0 = 0.
+q: what is 0 + 1? a: 0 + 1 = 1.
+q: what is 0 + 2? a: 0 + 2 = 2.
+q: what is 0 + 3? a: 0 + 3 = 3.
+q: what is 0 + 4? a: 0 + 4 = 4.
+q: what is 0 + 5? a: 0 + 5 = 5.
+q: what is 0 + 6? a: 0 + 6 = 6.
+q: what is 0 + 7? a: 0 + 7 = 7.
+q: what is 0 + 8? a: 0 + 8 = 8.
+q: what is 0 + 9? a: 0 + 9 = 9.
+q: what is 0 + 10? a: 0 + 10 = 10.
+q: what is 1 + 0? a: 1 + 0 = 1.
+q: what is 1 + 1? a: 1 + 1 = 2.
+q: what is 1 + 2? a: 1 + 2 = 3.
+q: what is 1 + 3? a: 1 + 3 = 4.
+q: what is 1 + 4? a: 1 + 4 = 5.
+q: what is 1 + 5? a: 1 + 5 = 6.
+q: what is 1 + 6? a: 1 + 6 = 7.
+q: what is 1 + 7? a: 1 + 7 = 8.
+q: what is 1 + 8? a: 1 + 8 = 9.
+q: what is 1 + 9? a: 1 + 9 = 10.
+q: what is 1 + 10? a: 1 + 10 = 11.
+q: what is 2 + 0? a: 2 + 0 = 2.
+q: what is 2 + 1? a: 2 + 1 = 3.
+q: what is 2 + 2? a: 2 + 2 = 4.
+q: what is 2 + 3? a: 2 + 3 = 5.
+q: what is 2 + 4? a: 2 + 4 = 6.
+q: what is 2 + 5? a: 2 + 5 = 7.
+q: what is 2 + 6? a: 2 + 6 = 8.
+q: what is 2 + 7? a: 2 + 7 = 9.
+q: what is 2 + 8? a: 2 + 8 = 10.
+q: what is 2 + 9? a: 2 + 9 = 11.
+q: what is 2 + 10? a: 2 + 10 = 12.
+q: what is 3 + 0? a: 3 + 0 = 3.
+q: what is 3 + 1? a: 3 + 1 = 4.
+q: what is 3 + 2? a: 3 + 2 = 5.
+q: what is 3 + 3? a: 3 + 3 = 6.
+q: what is 3 + 4? a: 3 + 4 = 7.
+q: what is 3 + 5? a: 3 + 5 = 8.
+q: what is 3 + 6? a: 3 + 6 = 9.
+q: what is 3 + 7? a: 3 + 7 = 10.
+q: what is 3 + 8? a: 3 + 8 = 11.
+q: what is 3 + 9? a: 3 + 9 = 12.
+q: what is 3 + 10? a: 3 + 10 = 13.
+q: what is 4 + 0? a: 4 + 0 = 4.
+q: what is 4 + 1? a: 4 + 1 = 5.
+q: what is 4 + 2? a: 4 + 2 = 6.
+q: what is 4 + 3? a: 4 + 3 = 7.
+q: what is 4 + 4? a: 4 + 4 = 8.
+q: what is 4 + 5? a: 4 + 5 = 9.
+q: what is 4 + 6? a: 4 + 6 = 10.
+q: what is 4 + 7? a: 4 + 7 = 11.
+q: what is 4 + 8? a: 4 + 8 = 12.
+q: what is 4 + 9? a: 4 + 9 = 13.
+q: what is 4 + 10? a: 4 + 10 = 14.
+q: what is 5 + 0? a: 5 + 0 = 5.
+q: what is 5 + 1? a: 5 + 1 = 6.
+q: what is 5 + 2? a: 5 + 2 = 7.
+q: what is 5 + 3? a: 5 + 3 = 8.
+q: what is 5 + 4? a: 5 + 4 = 9.
+q: what is 5 + 5? a: 5 + 5 = 10.
+q: what is 5 + 6? a: 5 + 6 = 11.
+q: what is 5 + 7? a: 5 + 7 = 12.
+q: what is 5 + 8? a: 5 + 8 = 13.
+q: what is 5 + 9? a: 5 + 9 = 14.
+q: what is 5 + 10? a: 5 + 10 = 15.
+q: what is 6 + 0? a: 6 + 0 = 6.
+q: what is 6 + 1? a: 6 + 1 = 7.
+q: what is 6 + 2? a: 6 + 2 = 8.
+q: what is 6 + 3? a: 6 + 3 = 9.
+q: what is 6 + 4? a: 6 + 4 = 10.
+q: what is 6 + 5? a: 6 + 5 = 11.
+q: what is 6 + 6? a: 6 + 6 = 12.
+q: what is 6 + 7? a: 6 + 7 = 13.
+q: what is 6 + 8? a: 6 + 8 = 14.
+q: what is 6 + 9? a: 6 + 9 = 15.
+q: what is 6 + 10? a: 6 + 10 = 16.
+q: what is 7 + 0? a: 7 + 0 = 7.
+q: what is 7 + 1? a: 7 + 1 = 8.
+q: what is 7 + 2? a: 7 + 2 = 9.
+q: what is 7 + 3? a: 7 + 3 = 10.
+q: what is 7 + 4? a: 7 + 4 = 11.
+q: what is 7 + 5? a: 7 + 5 = 12.
+q: what is 7 + 6? a: 7 + 6 = 13.
+q: what is 7 + 7? a: 7 + 7 = 14.
+q: what is 7 + 8? a: 7 + 8 = 15.
+q: what is 7 + 9? a: 7 + 9 = 16.
+q: what is 7 + 10? a: 7 + 10 = 17.
+q: what is 8 + 0? a: 8 + 0 = 8.
+q: what is 8 + 1? a: 8 + 1 = 9.
+q: what is 8 + 2? a: 8 + 2 = 10.
+q: what is 8 + 3? a: 8 + 3 = 11.
+q: what is 8 + 4? a: 8 + 4 = 12.
+q: what is 8 + 5? a: 8 + 5 = 13.
+q: what is 8 + 6? a: 8 + 6 = 14.
+q: what is 8 + 7? a: 8 + 7 = 15.
+q: what is 8 + 8? a: 8 + 8 = 16.
+q: what is 8 + 9? a: 8 + 9 = 17.
+q: what is 8 + 10? a: 8 + 10 = 18.
+q: what is 9 + 0? a: 9 + 0 = 9.
+q: what is 9 + 1? a: 9 + 1 = 10.
+q: what is 9 + 2? a: 9 + 2 = 11.
+q: what is 9 + 3? a: 9 + 3 = 12.
+q: what is 9 + 4? a: 9 + 4 = 13.
+q: what is 9 + 5? a: 9 + 5 = 14.
+q: what is 9 + 6? a: 9 + 6 = 15.
+q: what is 9 + 7? a: 9 + 7 = 16.
+q: what is 9 + 8? a: 9 + 8 = 17.
+q: what is 9 + 9? a: 9 + 9 = 18.
+q: what is 9 + 10? a: 9 + 10 = 19.
+q: what is 10 + 0? a: 10 + 0 = 10.
+q: what is 10 + 1? a: 10 + 1 = 11.
+q: what is 10 + 2? a: 10 + 2 = 12.
+q: what is 10 + 3? a: 10 + 3 = 13.
+q: what is 10 + 4? a: 10 + 4 = 14.
+q: what is 10 + 5? a: 10 + 5 = 15.
+q: what is 10 + 6? a: 10 + 6 = 16.
+q: what is 10 + 7? a: 10 + 7 = 17.
+q: what is 10 + 8? a: 10 + 8 = 18.
+q: what is 10 + 9? a: 10 + 9 = 19.
+q: what is 10 + 10? a: 10 + 10 = 20.
+q: what does water do at 100 degrees? a: it boils.
+q: when does water boil? a: at 100 degrees celsius.
+q: when does water freeze? a: at 0 degrees celsius.
+q: what goes around the sun? a: the earth goes around the sun.
+q: hello. a: hello, teacher.
+q: how are you? a: i am happy.
