@@ -57,6 +57,7 @@ def train_on_texts(texts, steps=300, lr=3e-3):
     block_size = model.block_size
 
     for step in range(1, steps + 1):
+        model.train()  # turn training mode back on after sampling
         if len(data_t) <= block_size + 1:
             break
         ix = torch.randint(0, len(data_t) - block_size - 1, (16,))
@@ -76,9 +77,21 @@ def train_on_texts(texts, steps=300, lr=3e-3):
     return model
 
 if __name__ == "__main__":
-    # Stage 0: tiny seed examples (replace/expand with teacher-generated lines)
+    # Lesson 1: the teacher's sentences
     seed_texts = [
-        "hello world. the sun is bright.",
-        "cat sits on mat. dog runs fast.",
-    ]
-    train_on_texts(seed_texts, steps=300)
+        "hello. i am your teacher.",
+        "hello teacher. i am new.",
+        "what is your name? my name is newborn.",
+        "the sun is hot. the ice is cold.",
+        "the sky is blue. the grass is green.",
+        "a cat says meow. a dog says woof.",
+        "the cat sits on the mat.",
+        "the dog runs in the park.",
+        "a bird can fly. a fish can swim.",
+        "i see a red ball. i see a big tree.",
+        "are you happy? yes, i am happy.",
+        "can a fish fly? no, a fish can swim.",
+        "good morning! the sun is up.",
+        "good night! the moon is up.",
+    ] * 5
+    train_on_texts(seed_texts, steps=1000)
