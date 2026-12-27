@@ -93,5 +93,24 @@ if __name__ == "__main__":
         "can a fish fly? no, a fish can swim.",
         "good morning! the sun is up.",
         "good night! the moon is up.",
+        # Lesson 2: computer parts
+        "a computer has many parts.",
+        "a keyboard is an input device.",
+        "a mouse is an input device.",
+        "a microphone is an input device.",
+        "a screen is an output device.",
+        "a speaker is an output device.",
+        "a printer is an output device.",
+        "input goes into the computer.",
+        "output comes out of the computer.",
+        "the cpu is the brain of the computer.",
+        "ram is short term memory.",
+        "a disk stores files for a long time.",
+        "what is a keyboard? it is an input device.",
+        "what is a mouse? it is an input device.",
+        "what is a screen? it is an output device.",
+        "what is a speaker? it is an output device.",
+        "what is the cpu? it is the brain of the computer.",
+        "what is ram? it is short term memory.",
     ] * 5
-    train_on_texts(seed_texts, steps=1000)
+    train_on_texts(seed_texts, steps=3000)
