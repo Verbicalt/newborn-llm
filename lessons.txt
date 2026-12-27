@@ -1,0 +1,58 @@
+hello. i am your teacher.
+hello teacher. i am new.
+what is your name? my name is newborn.
+the sun is hot. the ice is cold.
+the sky is blue. the grass is green.
+a cat says meow. a dog says woof.
+the cat sits on the mat.
+the dog runs in the park.
+a bird can fly. a fish can swim.
+i see a red ball. i see a big tree.
+are you happy? yes, i am happy.
+can a fish fly? no, a fish can swim.
+good morning! the sun is up.
+good night! the moon is up.
+a computer has many parts.
+a keyboard is an input device.
+a mouse is an input device.
+a microphone is an input device.
+a screen is an output device.
+a speaker is an output device.
+a printer is an output device.
+input goes into the computer.
+output comes out of the computer.
+the cpu is the brain of the computer.
+ram is short term memory.
+a disk stores files for a long time.
+what is a keyboard? it is an input device.
+what is a mouse? it is an input device.
+what is a screen? it is an output device.
+what is a speaker? it is an output device.
+what is the cpu? it is the brain of the computer.
+what is ram? it is short term memory.
+q: what is your name? a: my name is newborn.
+q: what is a mouse? a: it is an input device.
+q: what is a keyboard? a: it is an input device.
+q: what is a printer? a: it is an output device.
+q: what is a screen? a: it is an output device.
+q: what is ram? a: it is short term memory.
+q: what is the cpu? a: it is the brain of the computer.
+we use a mouse to click.
+we use a keyboard to type.
+we use a printer to print on paper.
+the alphabet starts with a b c d e.
+we count like this: 1 2 3 4 5 6 7 8 9 10.
+1 + 1 = 2
+2 + 2 = 4
+3 + 4 = 7
+10 - 5 = 5
+water freezes at 0 degrees celsius.
+water boils at 100 degrees celsius at sea level.
+the earth goes around the sun.
+the moon goes around the earth.
+plants need sunlight, water and air to grow.
+a byte has 8 bits.
+a bit is a 0 or a 1.
+software is the programs that run on a computer.
+hardware is the parts you can touch.
+python is a programming language.
