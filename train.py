@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-STEPS = 3000        # raise this when lessons.txt gets bigger
+STEPS = 5000        # raise this when lessons.txt gets bigger
 BATCH = 32
 BLOCK = 128         # how many characters he can see at once
 
