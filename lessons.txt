@@ -386,3 +386,216 @@ q: when does water freeze? a: at 0 degrees celsius.
 q: what goes around the sun? a: the earth goes around the sun.
 q: hello. a: hello, teacher.
 q: how are you? a: i am happy.
+q: what does a dog do? a: it barks and wags its tail.
+q: what can a dog do? a: it barks and wags its tail.
+q: tell me what a dog does. a: it barks and wags its tail.
+q: what does a cat do? a: it purrs and climbs.
+q: what can a cat do? a: it purrs and climbs.
+q: tell me what a cat does. a: it purrs and climbs.
+q: what does a cow do? a: it eats grass and gives milk.
+q: what can a cow do? a: it eats grass and gives milk.
+q: tell me what a cow does. a: it eats grass and gives milk.
+q: what does a horse do? a: it runs fast and gallops.
+q: what can a horse do? a: it runs fast and gallops.
+q: tell me what a horse does. a: it runs fast and gallops.
+q: what does a sheep do? a: it grows wool and grazes.
+q: what can a sheep do? a: it grows wool and grazes.
+q: tell me what a sheep does. a: it grows wool and grazes.
+q: what does a pig do? a: it roots in mud and oinks.
+q: what can a pig do? a: it roots in mud and oinks.
+q: tell me what a pig does. a: it roots in mud and oinks.
+q: what does a chicken do? a: it lays eggs and pecks grain.
+q: what can a chicken do? a: it lays eggs and pecks grain.
+q: tell me what a chicken does. a: it lays eggs and pecks grain.
+q: what does a duck do? a: it swims and quacks.
+q: what can a duck do? a: it swims and quacks.
+q: tell me what a duck does. a: it swims and quacks.
+q: what does a fish do? a: it swims and breathes with gills.
+q: what can a fish do? a: it swims and breathes with gills.
+q: tell me what a fish does. a: it swims and breathes with gills.
+q: what does a shark do? a: it swims and hunts in the sea.
+q: what can a shark do? a: it swims and hunts in the sea.
+q: tell me what a shark does. a: it swims and hunts in the sea.
+q: what does a whale do? a: it swims and breathes air.
+q: what can a whale do? a: it swims and breathes air.
+q: tell me what a whale does. a: it swims and breathes air.
+q: what does a dolphin do? a: it leaps and uses echoes to find food.
+q: what can a dolphin do? a: it leaps and uses echoes to find food.
+q: tell me what a dolphin does. a: it leaps and uses echoes to find food.
+q: what does an octopus do? a: it changes color and has eight arms.
+q: what can an octopus do? a: it changes color and has eight arms.
+q: tell me what an octopus does. a: it changes color and has eight arms.
+q: what does a crab do? a: it walks sideways and has a hard shell.
+q: what can a crab do? a: it walks sideways and has a hard shell.
+q: tell me what a crab does. a: it walks sideways and has a hard shell.
+q: what does a frog do? a: it jumps and swims.
+q: what can a frog do? a: it jumps and swims.
+q: tell me what a frog does. a: it jumps and swims.
+q: what does a toad do? a: it hops and has bumpy skin.
+q: what can a toad do? a: it hops and has bumpy skin.
+q: tell me what a toad does. a: it hops and has bumpy skin.
+q: what does a snake do? a: it slithers without legs.
+q: what can a snake do? a: it slithers without legs.
+q: tell me what a snake does. a: it slithers without legs.
+q: what does a turtle do? a: it hides inside a hard shell.
+q: what can a turtle do? a: it hides inside a hard shell.
+q: tell me what a turtle does. a: it hides inside a hard shell.
+q: what does a lizard do? a: it basks in warm sunlight.
+q: what can a lizard do? a: it basks in warm sunlight.
+q: tell me what a lizard does. a: it basks in warm sunlight.
+q: what does a crocodile do? a: it waits in rivers to catch food.
+q: what can a crocodile do? a: it waits in rivers to catch food.
+q: tell me what a crocodile does. a: it waits in rivers to catch food.
+q: what does an eagle do? a: it soars and hunts with sharp claws.
+q: what can an eagle do? a: it soars and hunts with sharp claws.
+q: tell me what an eagle does. a: it soars and hunts with sharp claws.
+q: what does an owl do? a: it hunts quietly at night.
+q: what can an owl do? a: it hunts quietly at night.
+q: tell me what an owl does. a: it hunts quietly at night.
+q: what does a penguin do? a: it swims well but cannot fly.
+q: what can a penguin do? a: it swims well but cannot fly.
+q: tell me what a penguin does. a: it swims well but cannot fly.
+q: what does an ostrich do? a: it runs fast but cannot fly.
+q: what can an ostrich do? a: it runs fast but cannot fly.
+q: tell me what an ostrich does. a: it runs fast but cannot fly.
+q: what does a parrot do? a: it copies sounds.
+q: what can a parrot do? a: it copies sounds.
+q: tell me what a parrot does. a: it copies sounds.
+q: what does a pigeon do? a: it coos and can find its way home.
+q: what can a pigeon do? a: it coos and can find its way home.
+q: tell me what a pigeon does. a: it coos and can find its way home.
+q: what does a crow do? a: it can use simple tools.
+q: what can a crow do? a: it can use simple tools.
+q: tell me what a crow does. a: it can use simple tools.
+q: what does a swan do? a: it glides on lakes.
+q: what can a swan do? a: it glides on lakes.
+q: tell me what a swan does. a: it glides on lakes.
+q: what does a flamingo do? a: it often stands on one leg.
+q: what can a flamingo do? a: it often stands on one leg.
+q: tell me what a flamingo does. a: it often stands on one leg.
+q: what does a hummingbird do? a: it hovers and drinks nectar.
+q: what can a hummingbird do? a: it hovers and drinks nectar.
+q: tell me what a hummingbird does. a: it hovers and drinks nectar.
+q: what does a lion do? a: it lives in a pride and roars.
+q: what can a lion do? a: it lives in a pride and roars.
+q: tell me what a lion does. a: it lives in a pride and roars.
+q: what does a tiger do? a: it hunts alone and has stripes.
+q: what can a tiger do? a: it hunts alone and has stripes.
+q: tell me what a tiger does. a: it hunts alone and has stripes.
+q: what does a leopard do? a: it climbs trees with its food.
+q: what can a leopard do? a: it climbs trees with its food.
+q: tell me what a leopard does. a: it climbs trees with its food.
+q: what does a cheetah do? a: it runs very fast.
+q: what can a cheetah do? a: it runs very fast.
+q: tell me what a cheetah does. a: it runs very fast.
+q: what does a wolf do? a: it hunts in a pack and howls.
+q: what can a wolf do? a: it hunts in a pack and howls.
+q: tell me what a wolf does. a: it hunts in a pack and howls.
+q: what does a fox do? a: it can hear prey under snow.
+q: what can a fox do? a: it can hear prey under snow.
+q: tell me what a fox does. a: it can hear prey under snow.
+q: what does a bear do? a: it can sleep through cold winters.
+q: what can a bear do? a: it can sleep through cold winters.
+q: tell me what a bear does. a: it can sleep through cold winters.
+q: what does a panda do? a: it eats mostly bamboo.
+q: what can a panda do? a: it eats mostly bamboo.
+q: tell me what a panda does. a: it eats mostly bamboo.
+q: what does a koala do? a: it sleeps a lot in trees.
+q: what can a koala do? a: it sleeps a lot in trees.
+q: tell me what a koala does. a: it sleeps a lot in trees.
+q: what does a kangaroo do? a: it hops and carries its baby in a pouch.
+q: what can a kangaroo do? a: it hops and carries its baby in a pouch.
+q: tell me what a kangaroo does. a: it hops and carries its baby in a pouch.
+q: what does an elephant do? a: it uses its trunk to grab food.
+q: what can an elephant do? a: it uses its trunk to grab food.
+q: tell me what an elephant does. a: it uses its trunk to grab food.
+q: what does a giraffe do? a: it eats high leaves with its long neck.
+q: what can a giraffe do? a: it eats high leaves with its long neck.
+q: tell me what a giraffe does. a: it eats high leaves with its long neck.
+q: what does a zebra do? a: it grazes and has stripes.
+q: what can a zebra do? a: it grazes and has stripes.
+q: tell me what a zebra does. a: it grazes and has stripes.
+q: what does a rhinoceros do? a: it has thick skin and horns.
+q: what can a rhinoceros do? a: it has thick skin and horns.
+q: tell me what a rhinoceros does. a: it has thick skin and horns.
+q: what does a hippopotamus do? a: it stays cool in rivers.
+q: what can a hippopotamus do? a: it stays cool in rivers.
+q: tell me what a hippopotamus does. a: it stays cool in rivers.
+q: what does a camel do? a: it stores fat in its humps.
+q: what can a camel do? a: it stores fat in its humps.
+q: tell me what a camel does. a: it stores fat in its humps.
+q: what does a deer do? a: it leaps away when scared.
+q: what can a deer do? a: it leaps away when scared.
+q: tell me what a deer does. a: it leaps away when scared.
+q: what does a moose do? a: it eats plants in lakes.
+q: what can a moose do? a: it eats plants in lakes.
+q: tell me what a moose does. a: it eats plants in lakes.
+q: what does a squirrel do? a: it buries nuts for later.
+q: what can a squirrel do? a: it buries nuts for later.
+q: tell me what a squirrel does. a: it buries nuts for later.
+q: what does a beaver do? a: it builds dams with sticks and mud.
+q: what can a beaver do? a: it builds dams with sticks and mud.
+q: tell me what a beaver does. a: it builds dams with sticks and mud.
+q: what does a rabbit do? a: it hops and thumps its back legs.
+q: what can a rabbit do? a: it hops and thumps its back legs.
+q: tell me what a rabbit does. a: it hops and thumps its back legs.
+q: what does a hedgehog do? a: it curls into a spiky ball.
+q: what can a hedgehog do? a: it curls into a spiky ball.
+q: tell me what a hedgehog does. a: it curls into a spiky ball.
+q: what does a bat do? a: it flies at night and uses echoes.
+q: what can a bat do? a: it flies at night and uses echoes.
+q: tell me what a bat does. a: it flies at night and uses echoes.
+q: what does a bee do? a: it collects nectar and makes honey.
+q: what can a bee do? a: it collects nectar and makes honey.
+q: tell me what a bee does. a: it collects nectar and makes honey.
+q: what does an ant do? a: it carries food and lives in a colony.
+q: what can an ant do? a: it carries food and lives in a colony.
+q: tell me what an ant does. a: it carries food and lives in a colony.
+q: what does a butterfly do? a: it flies and sips nectar.
+q: what can a butterfly do? a: it flies and sips nectar.
+q: tell me what a butterfly does. a: it flies and sips nectar.
+q: what does a spider do? a: it spins silk.
+q: what can a spider do? a: it spins silk.
+q: tell me what a spider does. a: it spins silk.
+q: what does a snail do? a: it crawls slowly and carries a shell.
+q: what can a snail do? a: it crawls slowly and carries a shell.
+q: tell me what a snail does. a: it crawls slowly and carries a shell.
+q: what does a worm do? a: it digs in the soil.
+q: what can a worm do? a: it digs in the soil.
+q: tell me what a worm does. a: it digs in the soil.
+q: what does a goat do? a: it climbs and eats plants.
+q: what can a goat do? a: it climbs and eats plants.
+q: tell me what a goat does. a: it climbs and eats plants.
+q: what does a donkey do? a: it carries loads and brays.
+q: what can a donkey do? a: it carries loads and brays.
+q: tell me what a donkey does. a: it carries loads and brays.
+q: what does a monkey do? a: it climbs and swings in trees.
+q: what can a monkey do? a: it climbs and swings in trees.
+q: tell me what a monkey does. a: it climbs and swings in trees.
+q: what does a gorilla do? a: it walks on its knuckles.
+q: what can a gorilla do? a: it walks on its knuckles.
+q: tell me what a gorilla does. a: it walks on its knuckles.
+q: what does a seal do? a: it swims and rests on ice or rocks.
+q: what can a seal do? a: it swims and rests on ice or rocks.
+q: tell me what a seal does. a: it swims and rests on ice or rocks.
+q: what does an otter do? a: it swims and floats on its back or plays.
+q: what can an otter do? a: it swims and floats on its back or plays.
+q: tell me what an otter does. a: it swims and floats on its back or plays.
+q: what does a jellyfish do? a: it drifts and can sting.
+q: what can a jellyfish do? a: it drifts and can sting.
+q: tell me what a jellyfish does. a: it drifts and can sting.
+q: what does a starfish do? a: it crawls on the sea floor.
+q: what can a starfish do? a: it crawls on the sea floor.
+q: tell me what a starfish does. a: it crawls on the sea floor.
+q: what does a seahorse do? a: it swims upright.
+q: what can a seahorse do? a: it swims upright.
+q: tell me what a seahorse does. a: it swims upright.
+q: what does a chameleon do? a: it can change color.
+q: what can a chameleon do? a: it can change color.
+q: tell me what a chameleon does. a: it can change color.
+q: what does a peacock do? a: it spreads its bright tail feathers.
+q: what can a peacock do? a: it spreads its bright tail feathers.
+q: tell me what a peacock does. a: it spreads its bright tail feathers.
+q: what does a woodpecker do? a: it pecks holes in trees.
+q: what can a woodpecker do? a: it pecks holes in trees.
+q: tell me what a woodpecker does. a: it pecks holes in trees.
